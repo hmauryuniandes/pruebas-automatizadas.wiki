@@ -94,5 +94,6 @@ https://github.com/hmauryuniandes/pruebas-automatizadas/issues/1
 ![image](https://user-images.githubusercontent.com/123336163/235329234-276241e2-e6c4-413a-8f1d-e2483310b229.png)
 
 2. No se puede navegar atrás desde la pantalla Code Injection en resolución media luego de haber editado el contenido. También genera un error en consola.
+https://github.com/hmauryuniandes/pruebas-automatizadas/issues/2
 
 ![image](https://user-images.githubusercontent.com/123336163/235329239-32cc9f0d-531f-428b-99f5-3557a3b9f094.png)

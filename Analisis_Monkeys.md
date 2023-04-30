@@ -89,6 +89,7 @@ Después de borrar las cookies del navegador y ejecutar el siguiente evento, la 
 ## Incidentes: 
 
 1. Error en consola luego de escribir la primera letra en el campo de búsqueda. Excepción no controlada.
+https://github.com/hmauryuniandes/pruebas-automatizadas/issues/1
  
 ![image](https://user-images.githubusercontent.com/123336163/235329234-276241e2-e6c4-413a-8f1d-e2483310b229.png)
 

@@ -34,7 +34,7 @@ La prueba se realizó usando el script llamado **smart-monkey.cy.js** que se enc
 **Con 1000 eventos:**
 - Número de ejecuciones: 9
 - Ejecuciones completadas sin errores: 0 
-- Tiempo total:  3 horas
+- Tiempo total:  1:30 horas
 - Incidentes encontrados: 2
 - Numero de errores del lado de cypress: 7
 

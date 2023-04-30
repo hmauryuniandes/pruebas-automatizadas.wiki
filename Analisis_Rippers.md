@@ -1,4 +1,4 @@
-# Preubas de Exploración Sistematica (Rippers)
+# Pruebas de Exploración Sistemática (Rippers)
 
 De acuerdo con la investigación presentada en el artículo "GUI Ripping: Reverse Engineering of Graphical User Interfaces for Testing" por Atif Memon, Ishan Banerjee y Adithya Nagarajan (2003), se define el término "ripper" como un método de ingeniería inversa utilizado para extraer información y estructuras de una interfaz gráfica de usuario (GUI). El objetivo principal del ripper es facilitar el proceso de pruebas de software al permitir que los testers creen casos de prueba de manera automatizada a partir de la información extraída de la GUI.
 

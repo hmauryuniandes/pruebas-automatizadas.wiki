@@ -18,3 +18,6 @@ Debido a su caracter automatizado, permite cubrir mayor cantidad de codigo, que 
 A pesar de que en la teoria se dice que uno de los problemas que se pueden tener con los rippers se relaciona con grandes tiempos de ejecucion, en el ejercicio realizado, se logro una exploracion completa de la pagina en tiempos muy razonables.
 
 En resumen, el equipo considera que los rippers son hermientas muy utiles y faciles de utilizar en diversos contextos, que agregan valor al proceso de pruebas, y por tanto a la calidad del software con el que se trabaja.
+
+## Pruebas realizadas
+

@@ -17,26 +17,26 @@ La prueba se realizó usando el script llamado **smart-monkey.cy.js** que se enc
 ## Resultados:
 
 **Con 50 eventos:**
-•	Número de ejecuciones: 1
-•	Ejecuciones completadas sin errores: 1 
-•	Tiempo total:  23 segundos
-•	Incidentes encontrados: 0
-•	Numero de errores del lado de cypress: 0
+- Número de ejecuciones: 1
+- Ejecuciones completadas sin errores: 1 
+- Tiempo total:  23 segundos
+- Incidentes encontrados: 0
+- Numero de errores del lado de cypress: 0
  
 **Con 200 eventos:**
-•	Número de ejecuciones: 1
-•	Ejecuciones completadas sin errores: 1 
-•	Tiempo total:  1:38 minutos
-•	Incidentes encontrados: 0
-•	Numero de errores del lado de cypress: 0
+- Número de ejecuciones: 1
+- Ejecuciones completadas sin errores: 1 
+- Tiempo total:  1:38 minutos
+- Incidentes encontrados: 0
+- Numero de errores del lado de cypress: 0
 
 
 **Con 1000 eventos:**
-•	Número de ejecuciones: 9
-•	Ejecuciones completadas sin errores: 0 
-•	Tiempo total:  3 horas
-•	Incidentes encontrados: 2
-•	Numero de errores del lado de cypress: 7
+- Número de ejecuciones: 9
+- Ejecuciones completadas sin errores: 0 
+- Tiempo total:  3 horas
+- Incidentes encontrados: 2
+- Numero de errores del lado de cypress: 7
 
  
 ## Contras: 
@@ -54,10 +54,15 @@ Después de borrar las cookies del navegador y ejecutar el siguiente evento, la 
 3. Eventos en donde la prueba se atasca, para hacer que la prueba fuera capaz de navegar desde el login hasta la pantalla principal (dashboard) fue necesario incluir el siguiente código, pero hay casos en que el evento aleatorio genera la acción de logout y la aplicación vuelve a la pantalla de Loguin, luego de esto la prueba se queda generando eventos solo para esta pantalla. 
 
 `cy.get('input[name="identification"]').type('hmaury1@gmail.com')`
+
 `cy.wait(500)`
+
 `cy.get('input[name="password"]').type('Hola123456*#')`
+
 `cy.wait(500)`
+
 `cy.get('#ember12').click()`
+
 `cy.wait(2000)`
 
 4. Eventos de navegación a una pantalla en blanco, en estos casos la prueba sigue ejecutándose, pero no hay ningún elemento en pantalla para generar una nueva acción, consideramos que este caso no es un bug de la aplicación bajo pruebas porque no fue posible replicarlo. 

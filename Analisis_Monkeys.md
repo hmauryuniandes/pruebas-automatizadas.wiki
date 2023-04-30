@@ -5,9 +5,13 @@
 La prueba se realizó usando el script llamado **smart-monkey.cy.js** que se encuentra en el repositorio de monkey-cypress.  La prueba fue ejecutada múltiples veces y el script fue ajustado para evitar encontrar los mismos errores de las ejecuciones anteriores.
 
 `const url = Cypress.config('baseUrl') || "http://localhost:2368/ghost/#/signin";`
+
 `const appName = Cypress.env('appName')|| "ghost";`
+
 `const events = Cypress.env('events')|| 1000;`
+
 `const delay = Cypress.env('delay') || 100;`
+
 `var seed = Cypress.env('seed');`
 
 ## Resultados:

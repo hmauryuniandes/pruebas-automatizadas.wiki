@@ -41,11 +41,13 @@ La prueba se realizó usando el script llamado **smart-monkey.cy.js** que se enc
  
 ## Contras: 
 
-1.Eventos inválidos que rompen la prueba, pero la aplicación sigue funcionando sin error. 
+1. Eventos inválidos que rompen la prueba, pero la aplicación sigue funcionando sin error. 
 
- Como se puede ver en la siguiente imagen al no existir ningún elemento scrollable en el sitio en esta parte de la aplicación el evento ScrollTo genera un error, para prevenir esto se puede validar previamente que existan elementos scrollable antes de hacer esta acción. En nuestro caso usamos el parámetro option = {ensureScrollable: false} para evitar este error.
+Como se puede ver en la siguiente imagen al no existir ningún elemento scrollable en el sitio en esta parte de la aplicación el evento ScrollTo genera un error, para prevenir esto se puede validar previamente que existan elementos scrollable antes de hacer esta acción. En nuestro caso usamos el parámetro `option = {ensureScrollable: false}` para evitar este error:
+![image](https://user-images.githubusercontent.com/123336163/235329151-eb0e9df9-da46-4f57-bdae-e05d3d78020a.png)
 
 Otro caso encontrado es cuando se pasan valores incorrectos a los métodos del API de pruebas, nuevamente podemos ver que es un error del lado de la prueba y no en la aplicación bajo pruebas, en la siguiente imagen se puede ver un ejemplo de esto: 
+![image](https://user-images.githubusercontent.com/123336163/235329160-fcf608cf-a6f1-4769-a377-bb3718792d35.png)
 
 2. Eventos que producen errores, pero corresponden al comportamiento esperado de la aplicación:
 

@@ -52,6 +52,8 @@ Otro caso encontrado es cuando se pasan valores incorrectos a los métodos del A
 2. Eventos que producen errores, pero corresponden al comportamiento esperado de la aplicación:
 
 Después de borrar las cookies del navegador y ejecutar el siguiente evento, la aplicación mostró la siguiente pantalla y denegó el acceso de todas las peticiones. Después de este resultado el evento de borrar cookies fue comentado para evitar llegar al mismo estado.
+![image](https://user-images.githubusercontent.com/123336163/235329197-e5bfb101-1f90-4d5b-93ba-81fa49a299e7.png)
+
  
 3. Eventos en donde la prueba se atasca, para hacer que la prueba fuera capaz de navegar desde el login hasta la pantalla principal (dashboard) fue necesario incluir el siguiente código, pero hay casos en que el evento aleatorio genera la acción de logout y la aplicación vuelve a la pantalla de Loguin, luego de esto la prueba se queda generando eventos solo para esta pantalla. 
 
@@ -69,10 +71,14 @@ Después de borrar las cookies del navegador y ejecutar el siguiente evento, la 
 
 4. Eventos de navegación a una pantalla en blanco, en estos casos la prueba sigue ejecutándose, pero no hay ningún elemento en pantalla para generar una nueva acción, consideramos que este caso no es un bug de la aplicación bajo pruebas porque no fue posible replicarlo. 
  
+![image](https://user-images.githubusercontent.com/123336163/235329201-d5220c4c-5340-4aa2-b567-5fa8b934fcc0.png)
+
 5. Numero alto de eventos inválidos, la aleatoriedad puede generar muchos eventos invalidad de manera consecutiva y hacer que la prueba no sea tan eficaz.
  
 6. Error en el navegador después de 10 minutos de ejecución de las pruebas: 
  
+![image](https://user-images.githubusercontent.com/123336163/235329208-8abf5bde-3854-4133-b4ed-fa479642d908.png)
+
 ## Pros:
 
 1. Las pruebas de reconocimiento aleatorias permiten encontrar errores raros en la aplicación.
